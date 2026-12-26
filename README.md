@@ -13,3 +13,5 @@ First-year B.Tech (CS & AI) student at **PW Institute of Innovation**, Bengaluru
 ## 🔗 Connect
 - **GitHub:** [github.com/Abirbhab752k](https://github.com/Abirbhab752k)
 - **Live Roadmap:** [carrer-roadmap-ten.vercel.app](https://carrer-roadmap-ten.vercel.app)
+
+*Built for the Open Source – 26 Batch portfolio challenge.*
