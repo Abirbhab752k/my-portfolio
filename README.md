@@ -15,3 +15,5 @@ First-year B.Tech (CS & AI) student at **PW Institute of Innovation**, Bengaluru
 - **Live Roadmap:** [carrer-roadmap-ten.vercel.app](https://carrer-roadmap-ten.vercel.app)
 
 *Built for the Open Source – 26 Batch portfolio challenge.*
+
+*Built for the Open Source – 26 Batch portfolio challenge.*
